@@ -62,9 +62,9 @@ export function PinnedCard({
 }: PinnedCardProps) {
   const isListing = variant === "listing";
 
-  // Cream-paper gradient + dot texture — spec values from the handoff.
+  // Cream-paper gradient + dot texture — colors live in globals.css so dark mode can swap them
   const paperBg =
-    "radial-gradient(rgba(150, 130, 100, 0.15) 1px, transparent 1px), linear-gradient(180deg, var(--color-cream-100) 0%, var(--color-cream-200) 100%)";
+    "radial-gradient(var(--paper-dot) 1px, transparent 1px), linear-gradient(180deg, var(--paper-top) 0%, var(--paper-bottom) 100%)";
 
   const authorMember = {
     ...splitName(author.name),
@@ -74,7 +74,7 @@ export function PinnedCard({
   return (
     <article
       className={cn(
-        "force-light relative isolate rounded-xl px-6 pt-5.5 shadow-(--paper-shadow) transition-shadow duration-200 hover:shadow-(--paper-shadow-hover)",
+        "relative isolate rounded-xl px-6 pt-5.5 shadow-(--paper-shadow) transition-shadow duration-200 hover:shadow-(--paper-shadow-hover)",
         isListing ? "pb-5 pl-7" : "pb-4.5",
       )}
       style={{
@@ -121,7 +121,7 @@ export function PinnedCard({
             </Link>
           </h3>
 
-          <div className="text-sm leading-[1.55] text-[oklch(0.25_0_0)]">
+          <div className="text-sm leading-[1.55] text-[oklch(0.25_0_0)] dark:text-[oklch(0.9_0_0)]">
             <RichTextContent html={body} />
           </div>
 
@@ -158,11 +158,11 @@ export function PinnedCard({
             {title}
           </h3>
 
-          <blockquote className="m-0 border-0 p-0 text-[14.5px] leading-[1.55] text-[oklch(0.28_0_0)]">
+          <blockquote className="m-0 border-0 p-0 text-[14.5px] leading-[1.55] text-[oklch(0.28_0_0)] dark:text-[oklch(0.88_0_0)]">
             {firstParagraph(body)}...
           </blockquote>
 
-          <div className="mt-3.5 flex flex-wrap items-center gap-2.5 border-t border-t-(--paper-divider) pt-3 text-[12.5px] text-[oklch(0.4_0_0)]">
+          <div className="mt-3.5 flex flex-wrap items-center gap-2.5 border-t border-t-(--paper-divider) pt-3 text-[12.5px] text-[oklch(0.4_0_0)] dark:text-[oklch(0.72_0_0)]">
             <MemberAvatar member={authorMember} size="sm" />
             <span className="text-accent-800 font-medium">{author.name}</span>
             <span
