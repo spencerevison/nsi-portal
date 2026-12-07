@@ -29,7 +29,7 @@ export function NsiMark({ variant }: { variant: Variant }) {
           className={
             onphoto
               ? "text-cream-100/80 text-2xs mt-1.25 font-mono whitespace-nowrap [text-shadow:0_1px_10px_rgba(0,0,0,0.25)]"
-              : "text-2xs mt-1.25 font-mono whitespace-nowrap text-[oklch(0.5_0_0)]"
+              : "text-2xs mt-1.25 font-mono whitespace-nowrap text-[oklch(0.5_0_0)] dark:text-[oklch(0.7_0_0)]"
           }
         >
           North Secretary Island

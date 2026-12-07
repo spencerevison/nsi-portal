@@ -11,7 +11,7 @@ import { NsiMark } from "../nsi-mark";
 type Step = "email" | "code" | "password";
 
 const inputCls =
-  "h-11 w-full rounded-md border border-cream-400 bg-white px-3.5 text-sm text-foreground outline-none focus:border-accent-600";
+  "h-11 w-full rounded-md border border-cream-400 bg-white px-3.5 dark:border-white/15 dark:bg-white/5 text-sm text-foreground outline-none focus:border-accent-600";
 const labelCls = "text-accent-800 mb-1.5 block text-xs font-medium";
 
 export default function ForgotPasswordPage() {
@@ -73,7 +73,7 @@ export default function ForgotPasswordPage() {
   }[step];
 
   return (
-    <main className="force-light bg-cream-100 flex min-h-screen items-center justify-center px-6 py-8">
+    <main className="flex min-h-screen items-center justify-center bg-(--paper-top) px-6 py-8">
       <section className="w-full max-w-[380px]">
         <div className="mb-8">
           <NsiMark variant="onpaper" />
@@ -81,7 +81,7 @@ export default function ForgotPasswordPage() {
         <h1 className="text-accent-900 m-0 mb-2.5 text-[28px] leading-[1.2] font-semibold tracking-tight">
           {copy[0]}
         </h1>
-        <p className="m-0 mb-8 text-sm leading-[1.5] text-[oklch(0.48_0_0)]">
+        <p className="m-0 mb-8 text-sm leading-[1.5] text-[oklch(0.48_0_0)] dark:text-[oklch(0.72_0_0)]">
           {copy[1]}
         </p>
 
@@ -119,7 +119,7 @@ export default function ForgotPasswordPage() {
           <button
             type="submit"
             disabled={busy}
-            className="bg-accent-600 text-cream-50 hover:bg-accent-800 mt-5 flex h-11 w-full items-center justify-center gap-2 rounded-md text-sm font-medium disabled:opacity-60"
+            className="bg-accent-600 text-cream-50 dark:text-accent-50 hover:bg-accent-800 mt-5 flex h-11 w-full items-center justify-center gap-2 rounded-md text-sm font-medium disabled:opacity-60"
           >
             {busy ? (
               <>

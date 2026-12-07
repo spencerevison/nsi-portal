@@ -54,7 +54,7 @@ export function SignInCard() {
   }
 
   const inputBase =
-    "h-11 w-full rounded-md border border-cream-400 bg-white px-3.5 text-sm text-foreground transition-[border-color,box-shadow] duration-[120ms] outline-none focus:border-accent-600 focus:shadow-[0_0_0_3px_color-mix(in_oklch,var(--accent-600)_18%,transparent)] aria-invalid:border-destructive aria-invalid:shadow-[0_0_0_3px_color-mix(in_oklch,var(--destructive)_18%,transparent)]";
+    "h-11 w-full rounded-md border border-cream-400 bg-white px-3.5 dark:border-white/15 dark:bg-white/5 text-sm text-foreground transition-[border-color,box-shadow] duration-[120ms] outline-none focus:border-accent-600 focus:shadow-[0_0_0_3px_color-mix(in_oklch,var(--accent-600)_18%,transparent)] aria-invalid:border-destructive aria-invalid:shadow-[0_0_0_3px_color-mix(in_oklch,var(--destructive)_18%,transparent)]";
 
   const labelBase = "text-accent-800 mb-1.5 block text-xs font-medium";
 
@@ -66,7 +66,7 @@ export function SignInCard() {
       <h1 className="text-accent-900 m-0 mb-2.5 text-[28px] leading-[1.2] font-semibold tracking-tight">
         Sign in
       </h1>
-      <p className="m-0 mb-8 text-sm leading-[1.5] text-[oklch(0.48_0_0)]">
+      <p className="m-0 mb-8 text-sm leading-[1.5] text-[oklch(0.48_0_0)] dark:text-[oklch(0.72_0_0)]">
         Welcome back to the NSI community.
       </p>
 
@@ -126,7 +126,7 @@ export function SignInCard() {
           type="submit"
           disabled={submitting}
           className={cn(
-            "bg-accent-600 text-cream-50 hover:bg-accent-800 mt-2.5 flex h-11 w-full items-center justify-center gap-2 rounded-md border-0 text-sm font-medium transition-[background,transform] duration-[120ms] active:translate-y-px disabled:cursor-not-allowed disabled:opacity-60",
+            "bg-accent-600 text-cream-50 dark:text-accent-50 hover:bg-accent-800 mt-2.5 flex h-11 w-full items-center justify-center gap-2 rounded-md border-0 text-sm font-medium transition-[background,transform] duration-[120ms] active:translate-y-px disabled:cursor-not-allowed disabled:opacity-60",
           )}
         >
           {submitting ? (

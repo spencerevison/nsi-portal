@@ -89,7 +89,7 @@ function Split({ photo }: { photo: Photo | null }) {
               className="object-cover"
               style={{ objectPosition: photo.focal }}
             />
-            {/* subtle top/bottom scrim — frames the photo against the cream panel */}
+            {/* subtle top/bottom scrim — frames the photo against the paper panel */}
             <div
               className="pointer-events-none absolute inset-0"
               style={{
@@ -100,7 +100,7 @@ function Split({ photo }: { photo: Photo | null }) {
           </>
         ) : null}
       </aside>
-      <main className="force-light bg-cream-100 flex items-center justify-center px-6 py-8 md:p-12">
+      <main className="flex items-center justify-center bg-(--paper-top) px-6 py-8 md:p-12">
         <SignInCard />
       </main>
     </div>
@@ -128,13 +128,11 @@ function Immersive({ photo }: { photo: Photo }) {
         }}
       />
       <div
-        className="force-light relative z-[2] w-full max-w-[420px] px-6 pt-7 pb-6 md:px-10 md:pt-10 md:pb-8"
+        className="relative z-[2] w-full max-w-[420px] border border-[rgba(251,248,242,0.65)] bg-[rgba(251,248,242,0.88)] px-6 pt-7 pb-6 md:px-10 md:pt-10 md:pb-8 dark:border-[rgba(230,210,170,0.14)] dark:bg-[rgba(38,35,29,0.85)]"
         style={{
-          background: "rgba(251, 248, 242, 0.88)",
           backdropFilter: "blur(20px) saturate(1.2)",
           WebkitBackdropFilter: "blur(20px) saturate(1.2)",
           borderRadius: "var(--radius-xl)",
-          border: "1px solid rgba(251, 248, 242, 0.65)",
           boxShadow:
             "0 1px 0 rgba(255,255,255,0.4) inset, 0 24px 60px -20px rgba(12,27,31,0.45), 0 8px 20px -12px rgba(12,27,31,0.3)",
         }}
